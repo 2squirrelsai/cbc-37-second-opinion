@@ -1,0 +1,14 @@
+{
+  "name": "@cbc/second-opinion",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "One keystroke: what this page assumes, what it leaves out, and what would have to be true for it to be wrong. No scores.",
+  "scripts": {
+    "build": "node ../tools/build.mjs"
+  },
+  "dependencies": {
+    "@cbc/core": "file:../00-claude-browser-core"
+  },
+  "_depsReason": "@cbc/core is a vendored in-repo copy of the shared package (00-claude-browser-core), not a third-party dependency. It is inlined at build time by tools/build.mjs — MV3 forbids remotely hosted code and Chrome resolves neither bare specifiers nor node_modules at runtime. Zero third-party code enters the packaged extension. See TRUST-SPEC B5."
+}
